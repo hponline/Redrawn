@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ZombiInside
+  m_Controller: {fileID: 9100000, guid: ac89d1e1e973ad94a80671a0565b0a02, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 1827226128182048838, guid: 7fcf0c52629302e40bab7d2d95a2fcb3, type: 3}
+    m_OverrideClip: {fileID: 1827226128182048838, guid: a008fdaa75380094cbfa51c12dc335c4, type: 3}
